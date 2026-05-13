@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(source /c/Users/jin/python-project/.venv/Scripts/activate)",
+      "Bash(pip install:*)"
+    ]
+  }
+}
